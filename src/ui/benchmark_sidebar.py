@@ -242,7 +242,7 @@ def render_benchmark_sidebar(
 
 
 def _render_logo() -> None:
-    logo_path = Path("assets/logo.png")
+    logo_path = Path("assets/logo-dark.svg")
     if not logo_path.exists():
         return
     with logo_path.open("rb") as handle:
@@ -251,7 +251,7 @@ def _render_logo() -> None:
         (
             "<div "
             "style=\"text-align:center;margin-top:-60px;margin-bottom:20px;\">"
-            f"<img src=\"data:image/png;base64,{encoded_logo}\" width=\"240\">"
+            f"<img src=\"data:image/svg+xml;base64,{encoded_logo}\" width=\"240\" alt=\"ABS-LLM\">"
             "</div>"
         ),
         unsafe_allow_html=True,
