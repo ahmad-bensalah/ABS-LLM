@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/logo.png" width="320" alt="ABS-LLM">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo.svg" width="420" alt="ABS-LLM">
+  </picture>
 </p>
 
 <p align="center">Automated red-team testing for LLM system prompts across 12 security and behavior categories.<br> Test your prompts against adversarial scenarios and identify weaknesses before deployment.</p>
