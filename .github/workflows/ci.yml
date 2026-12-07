@@ -23,7 +23,7 @@ jobs:
           node-version: "20"
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: pip install -r requirements.txt pytest
 
       - name: Install browser smoke dependencies
         run: |
@@ -31,7 +31,7 @@ jobs:
           npx playwright install --with-deps chromium
 
       - name: Run tests
-        run: pytest tests/
+        run: python -m pytest tests/
 
       - name: Run admin browser smoke
         run: npm run test:admin-smoke
