@@ -55,20 +55,9 @@ This project fills that gap: a reproducible, multi-category benchmark that treat
 
 ## Architecture
 
-```mermaid
-flowchart TB
-    subgraph row1[" "]
-        direction LR
-        A[System Prompt + Dataset] --> B[CLI / UI / API] --> C[Benchmark Engine] --> D[Provider Layer]
-    end
-    subgraph row2[" "]
-        direction LR
-        E[LLM Response] --> F[Judge Stack] --> G[Score + Report]
-    end
-    D --> E
-    style row1 fill:none,stroke:none
-    style row2 fill:none,stroke:none
-```
+<p align="center">
+  <img src="assets/architecture.gif" alt="Animated diagram, How ABS-LLM Red-Teams a System Prompt: Attack your prompt before users do: 12 test categories, 15+ providers, a score CI can fail on." width="900">
+</p>
 
 Components:
 - `src/core/` — benchmark runner, 12-category classifier, universal judge, assertions, detectors
